@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dupfind"
+version = "0.1.0"
+description = "Find duplicate files by content hash and move the extra copies to a trash folder."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mohamed Mahmoud Sadek" }]
+keywords = ["duplicates", "dedupe", "disk-usage", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: System :: Filesystems",
+]
+
+[project.scripts]
+dupfind = "dupfind.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/eltourkyy1/dupfind"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
